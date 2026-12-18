@@ -5,3 +5,12 @@ dist/
 !.env.example
 .DS_Store
 *.log
+
+# Expo / React Native
+.expo/
+.expo-shared/
+*.tsbuildinfo
+
+# Native build outputs
+android/.gradle/
+ios/Pods/
